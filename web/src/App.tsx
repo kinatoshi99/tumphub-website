@@ -1,3 +1,4 @@
+import FaqAccordion from './components/FaqAccordion'
 import Aurora from './components/react-bits/Aurora'
 import ShinyText from './components/react-bits/ShinyText'
 import SplitText from './components/react-bits/SplitText'
@@ -18,6 +19,9 @@ export default function App() {
           text="POS ร้านปุ๋ยยา ขับเคลื่อนด้วย AI"
           className="text-xl md:text-2xl"
         />
+        <div className="mt-8 w-full">
+          <FaqAccordion />
+        </div>
       </div>
     </main>
   )
